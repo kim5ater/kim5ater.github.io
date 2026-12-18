@@ -1,0 +1,1084 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>色釉釉小视频网站_手机高清短视频在线观看_免费短视频资源分享</title>
+<meta name="description" content="色釉釉小视频网站是一个专注于高清短视频在线观看与免费资源分享的平台，聚合潮流生活、城市记录、美食旅拍与创意短片，移动端流畅播放，每日持续更新。">
+<meta name="keywords" content="色釉釉小视频网站,短视频在线观看,免费短视频资源,手机高清短视频,短视频分享平台">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="色釉釉小视频网站_手机高清短视频在线观看_免费短视频资源分享">
+<meta property="og:description" content="聚合高清短视频在线观看与免费资源分享，潮流生活、城市记录、美食旅拍与创意短片每日更新。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b2a4a'/%3E%3Ccircle cx='32' cy='32' r='14' fill='none' stroke='%23f39c4a' stroke-width='4'/%3E%3Cpolygon points='28,24 28,40 42,32' fill='%23f39c4a'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#16213e;
+  --ink-soft:#3d4a68;
+  --paper:#f6f8fc;
+  --card:#ffffff;
+  --primary:#1f4e8c;
+  --primary-dark:#14386a;
+  --accent:#f39c4a;
+  --accent-dark:#d97f2b;
+  --line:#dde5f2;
+  --muted:#6b7a99;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(22,33,62,.08);
+  --shadow-hover:0 14px 36px rgba(22,33,62,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(.95rem,1vw + .5rem,1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover,a:focus{color:var(--accent-dark);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1160px,92vw);margin-inline:auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip-link:focus{left:1rem;top:1rem}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:clamp(1.1rem,2.4vw,1.4rem);font-weight:800;letter-spacing:.5px;
+  color:var(--ink);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--primary),#3f7bc4);
+  display:grid;place-items:center;color:#ffd9a8;font-size:.9rem;font-weight:900;flex:
+  0 0 auto;
+  box-shadow:0 4px 12px rgba(31,78,140,.35);
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--primary);color:#fff;border:0;
+  padding:.5rem .9rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--primary-dark)}
+.main-nav{display:flex;gap:.35rem;flex-wrap:wrap}
+.main-nav a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:#e8f0fb;color:var(--primary-dark);text-decoration:none}
+.main-nav a.active{background:var(--primary);color:#fff}
+.header-actions{margin-left:auto;display:flex;gap:.5rem;align-items:center}
+.search-box{display:flex;align-items:center;gap:.4rem}
+.search-box input{
+  width:clamp(120px,18vw,210px);padding:.5rem .8rem;border:1.5px solid var(--line);
+  border-radius:999px;font-size:.9rem;color:var(--ink);background:#fff;transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--primary);box-shadow:0 0 0 4px rgba(31,78,140,.12);outline:none}
+.btn{
+  border:0;border-radius:999px;padding:.55rem 1.1rem;font-size:.92rem;font-weight:700;
+  cursor:pointer;transition:transform .18s,background .2s,box-shadow .2s;
+  background:var(--accent);color:#fff;
+}
+.btn:hover{background:var(--accent-dark);transform:translateY(-1px)}
+.btn:active{transform:translateY(0)}
+.btn.ghost{background:#fff;color:var(--primary);border:1.5px solid var(--line)}
+.btn.ghost:hover{border-color:var(--primary);background:#f2f7ff}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#12294d 0%,#1f4e8c 48%,#2e6bb5 100%);
+  color:#fff;padding:clamp(2.4rem,6vw,4.5rem) 0 clamp(2.6rem,6vw,4.2rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:70%;
+  background:radial-gradient(ellipse at center,rgba(243,156,74,.28),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.28);padding:.3rem .85rem;border-radius:999px;
+  font-size:.8rem;letter-spacing:1px;color:#ffd9a8;font-weight:700;
+}
+.hero h1{font-size:clamp(1.7rem,4.6vw,2.7rem);line-height:1.28;margin:.9rem 0 .8rem;font-weight:800}
+.hero p.lead{font-size:clamp(.98rem,1.6vw,1.1rem);color:#e2ecf9;max-width:56ch;margin:0 0 1.5rem}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.hero-cta .btn.ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)}
+.hero-cta .btn.ghost:hover{background:rgba(255,255,255,.22)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:2rem;max-width:520px}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:.75rem .6rem;text-align:center}
+.hero-stats strong{display:block;font-size:clamp(1.1rem,2.4vw,1.5rem);color:#ffd9a8}
+.hero-stats span{font-size:.78rem;color:#d7e5f7}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:22px;
+  padding:.8rem;backdrop-filter:blur(6px);box-shadow:0 20px 50px rgba(0,0,0,.22);
+}
+.hero-card img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.82rem;color:#e2ecf9;padding:.6rem .4rem .2rem}
+
+/* 通用 section */
+section{padding:clamp(2.6rem,5.5vw,4.4rem) 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head .kicker{
+  color:var(--accent-dark);font-weight:800;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;
+}
+.section-head h2{font-size:clamp(1.4rem,3.2vw,2rem);line-height:1.35;margin:.4rem 0 .7rem;font-weight:800}
+.section-head p{color:var(--muted);margin:0}
+
+/* 特色 */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.feature-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.feature-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c3d6f0}
+.feature-ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:1.3rem;
+  background:linear-gradient(135deg,#e8f0fb,#d5e4f9);color:var(--primary);margin-bottom:.9rem;
+}
+.feature-card h3{margin:.2rem 0 .5rem;font-size:1.06rem}
+.feature-card p{margin:0;color:var(--ink-soft);font-size:.94rem}
+
+/* 标签筛选 + 视频卡片 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.video-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.3rem}
+.video-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.video-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.video-thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#0e1b30}
+.video-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.video-card:hover .video-thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(16,29,52,.82);color:#ffd9a8;
+  font-size:.74rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.duration{
+  position:absolute;bottom:.7rem;right:.7rem;background:rgba(16,29,52,.82);color:#fff;
+  font-size:.74rem;padding:.15rem .5rem;border-radius:6px;font-variant-numeric:tabular-nums;
+}
+.video-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.video-body h3{margin:0;font-size:1.02rem;line-height:1.45}
+.video-body p{margin:0;color:var(--muted);font-size:.9rem;flex:1}
+.video-meta{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:var(--muted);flex-wrap:wrap}
+.video-actions{display:flex;gap:.5rem;align-items:center;margin-top:.2rem;flex-wrap:wrap}
+.mini-btn{
+  background:#f1f5fb;border:1px solid var(--line);border-radius:999px;padding:.32rem .75rem;
+  font-size:.82rem;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--primary);color:var(--primary-dark);background:#e8f0fb}
+.mini-btn.liked{background:#fde8d4;border-color:#f5b478;color:var(--accent-dark)}
+.mini-btn.saved{background:#e3eefc;border-color:#9dc0ec;color:var(--primary-dark)}
+.empty-msg{display:none;text-align:center;color:var(--muted);padding:2rem 1rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 深度内容两栏 */
+.two-col{display:grid;grid-template-columns:1.35fr .65fr;gap:clamp(1.4rem,3vw,2.4rem);align-items:start}
+.article-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.2rem,3vw,2rem);box-shadow:var(--shadow)}
+.article-card h3{margin-top:1.4rem;font-size:1.12rem}
+.article-card h3:first-child{margin-top:0}
+.article-card p{color:var(--ink-soft);margin:.6rem 0}
+.article-card ul{padding-left:1.2rem;color:var(--ink-soft)}
+.article-card li{margin:.35rem 0}
+.side-stack{display:flex;flex-direction:column;gap:1.1rem}
+.side-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow)}
+.side-card h3{margin:0 0 .7rem;font-size:1rem}
+.side-card p{margin:0 0 .6rem;font-size:.9rem;color:var(--muted)}
+.trend-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.55rem}
+.trend-list li{display:flex;gap:.6rem;align-items:flex-start;font-size:.9rem;color:var(--ink-soft)}
+.trend-list .num{
+  flex:0 0 auto;width:22px;height:22px;border-radius:7px;background:#e8f0fb;color:var(--primary);
+  display:grid;place-items:center;font-size:.76rem;font-weight:800;
+}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:.7rem;max-width:900px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;cursor:pointer;
+  font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--primary-dark)}
+.faq-q .arrow{transition:transform .25s;color:var(--accent-dark);font-size:.9rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;padding:0 1.1rem;color:var(--ink-soft);font-size:.92rem}
+.faq-item.open .faq-a{max-height:340px;padding:0 1.1rem 1rem}
+
+/* 评论 */
+.comment-list{display:flex;flex-direction:column;gap:.9rem;margin-top:1.2rem}
+.comment{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;box-shadow:var(--shadow)}
+.comment-head{display:flex;align-items:center;gap:.6rem;margin-bottom:.35rem;flex-wrap:wrap}
+.avatar{
+  width:32px;height:32px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--primary),#5b93d6);color:#fff;font-size:.82rem;font-weight:800;
+}
+.comment-head strong{font-size:.92rem}
+.comment-head time{font-size:.78rem;color:var(--muted)}
+.comment p{margin:.2rem 0 .5rem;color:var(--ink-soft);font-size:.92rem}
+.comment-actions{display:flex;gap:.5rem;flex-wrap:wrap}
+.comment-extra{display:none;margin-top:.7rem;padding-top:.7rem;border-top:1px dashed var(--line);color:var(--muted);font-size:.86rem}
+.comment.expanded .comment-extra{display:block}
+
+/* 关于 / 数据 */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center}
+.about-grid figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-grid img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem;margin-top:1.6rem}
+.stat-row div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem .5rem;text-align:center;box-shadow:var(--shadow)}
+.stat-row strong{display:block;color:var(--primary-dark);font-size:clamp(1.05rem,2.2vw,1.4rem)}
+.stat-row span{font-size:.78rem;color:var(--muted)}
+
+/* CTA */
+.cta-band{
+  background:linear-gradient(140deg,#14386a,#1f4e8c 60%,#2f6bb4);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4.5vw,3rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+  box-shadow:0 22px 50px rgba(20,56,106,.28);
+}
+.cta-band h2{margin:.3rem 0 .8rem;font-size:clamp(1.3rem,3vw,1.9rem);line-height:1.35}
+.cta-band p{color:#dbe8f8;margin:0 0 1.2rem}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.cta-note{font-size:.82rem;color:#c3d7f0;margin-top:.8rem}
+.cta-panel{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:1.2rem}
+.cta-panel dl{margin:0;display:grid;gap:.7rem}
+.cta-panel dt{font-size:.8rem;color:#c3d7f0}
+.cta-panel dd{margin:.1rem 0 0;font-weight:700;font-size:1rem}
+
+/* 页脚 */
+.site-footer{background:#0f1f39;color:#c3d3ea;padding:3rem 0 1.6rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{font-size:.88rem;color:#9fb4d2;margin:.4rem 0}
+.site-footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.45rem}
+.site-footer ul a{color:#a8bcd8;font-size:.88rem}
+.site-footer ul a:hover{color:#ffd9a8}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;color:#8aa0be;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast / 弹窗 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(12,22,40,.62);display:none;z-index:300;
+  align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal.show{display:flex}
+.modal-box{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal-box h3{margin:0 0 .9rem;font-size:1.15rem}
+.modal-box p{color:var(--ink-soft);font-size:.93rem}
+.modal-box form{display:flex;flex-direction:column;gap:.8rem;margin-top:.8rem}
+.modal-box textarea,.modal-box input{
+  border:1.5px solid var(--line);border-radius:10px;padding:.65rem .8rem;font-family:inherit;font-size:.92rem;
+}
+.modal-box textarea{min-height:96px;resize:vertical}
+.modal-box .row{display:flex;gap:.6rem;justify-content:flex-end;margin-top:.4rem}
+.modal-close{background:none;border:0;float:right;font-size:1.3rem;color:var(--muted);cursor:pointer;line-height:1}
+.modal-close:hover{color:var(--ink)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:0 10px 24px rgba(31,78,140,.4);z-index:120;
+}
+#toTop:hover{background:var(--primary-dark)}
+#toTop.show{display:block}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .two-col{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .about-grid{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    display:none;flex-direction:column;width:100%;order:5;padding:.5rem 0;
+    border-top:1px solid var(--line);margin-top:.5rem;
+  }
+  .main-nav.open{display:flex}
+  .main-nav a{padding:.6rem .8rem;border-radius:10px}
+  .header-actions{width:100%;order:4;margin-left:0}
+  .search-box{flex:1}
+  .search-box input{width:100%}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .stat-row{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .video-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"色釉釉小视频网站",
+      "url":"https://www.seyouyao.video/",
+      "description":"色釉釉小视频网站，专注于手机高清短视频在线观看与免费短视频资源分享的平台，聚合生活、城市、美食、旅拍与创意短片。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.seyouyao.video/search?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"色釉釉小视频网站",
+      "url":"https://www.seyouyao.video/",
+      "logo":"https://www.seyouyao.video/logo.png",
+      "description":"短视频内容聚合与在线观看平台。",
+      "foundingDate":"2021-05-18",
+      "sameAs":["https://www.seyouyao.video/about"]
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"色釉釉小视频网站的视频需要注册才能观看吗？","acceptedAnswer":{"@type":"Answer","text":"大部分短视频内容可直接在线观看，收藏与投稿需要登录账号。"}},
+        {"@type":"Question","name":"手机上播放会消耗很多流量吗？","acceptedAnswer":{"@type":"Answer","text":"平台提供多种清晰度，移动网络下默认标清播放，可手动切换高清。"}},
+        {"@type":"Question","name":"如何把喜欢的短视频加入收藏？","acceptedAnswer":{"@type":"Answer","text":"在视频卡片上点击收藏按钮即可，状态会实时更新并同步到个人收藏夹。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="色釉釉小视频网站 首页">
+      <span class="logo-mark" aria-hidden="true">釉</span>
+      <span>色釉釉小视频网站</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#shorts" class="active">精选短片</a>
+      <a href="#topics">专题解析</a>
+      <a href="#faq">常见问题</a>
+      <a href="#community">观众评论</a>
+      <a href="#about">关于平台</a>
+    </nav>
+    <div class="header-actions">
+      <div class="search-box">
+        <label class="skip-link" for="searchInput">搜索短视频</label>
+        <input id="searchInput" type="search" placeholder="搜索短片、城市、美食…" autocomplete="off">
+        <button class="btn ghost" id="searchBtn" type="button">搜索</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">高清短视频 · 每日更新</span>
+        <h1 id="heroTitle">色釉釉小视频网站：让每一段城市光影都被看见</h1>
+        <p class="lead">在色釉釉小视频网站，你可以随时随地在线观看画质细腻的短视频，从清晨的街角早点摊到深夜的路灯与雨滴，从沿海城市的日落航拍到山城巷弄的烟火气。我们以手机端优先体验为核心，把免费短视频资源整理成顺手可刷的内容流，也为创作者保留清晰的投稿入口。</p>
+        <div class="hero-cta">
+          <a class="btn" href="#shorts">浏览精选短片</a>
+          <a class="btn ghost" href="#topics">了解内容专题</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12.6万+</strong><span>在库短视频</span></div>
+          <div><strong>860万</strong><span>累计播放次数</span></div>
+          <div><strong>3.2万</strong><span>活跃创作者</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=900&q=70" alt="色釉釉小视频网站上正在播放的城市夜景短视频画面" loading="lazy" width="900" height="675">
+        <figcaption>首页轮播位 · 城市夜景短片《灯火三公里》，4K 采集，移动端自动适配码率。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="shorts" aria-labelledby="shortsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Featured</span>
+        <h2 id="shortsTitle">色釉釉小视频网站精选短片</h2>
+        <p>以下短片均在色釉釉小视频网站上可在线观看，支持标签筛选与关键词搜索。点击标签即可快速缩小范围，搜索框会实时过滤当前列表。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="短片标签筛选">
+        <button class="chip active" data-tag="全部">全部</button>
+        <button class="chip" data-tag="城市">城市</button>
+        <button class="chip" data-tag="美食">美食</button>
+        <button class="chip" data-tag="旅拍">旅拍</button>
+        <button class="chip" data-tag="日常">日常</button>
+        <button class="chip" data-tag="创意">创意</button>
+      </div>
+
+      <div class="video-grid" id="videoGrid">
+
+        <article class="video-card" data-tag="城市" data-title="城市 夜景 霓虹 街拍 灯光">
+          <div class="video-thumb">
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=70" alt="城市夜景霓虹灯下的街道短视频封面" loading="lazy" width="800" height="450">
+            <span class="badge">城市</span>
+            <span class="duration">02:14</span>
+          </div>
+          <div class="video-body">
+            <h3>灯火三公里：一条街的夜晚</h3>
+            <p>手持稳定器沿街记录霓虹亮度变化，三段式运镜呈现城市夜晚的呼吸节奏，适合在色釉釉小视频网站的夜间推荐位观看。</p>
+            <div class="video-meta"><span>播放 6.8万</span><span>点赞 <b class="like-count">1284</b></span></div>
+            <div class="video-actions">
+              <button class="mini-btn like-btn" type="button">♡ 点赞</button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tag="美食" data-title="美食 早餐 面馆 烟火 小吃">
+          <div class="video-thumb">
+            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=70" alt="热气腾腾的早餐面馆短视频封面图" loading="lazy" width="800" height="450">
+            <span class="badge">美食</span>
+            <span class="duration">01:47</span>
+          </div>
+          <div class="video-body">
+            <h3>六点半的第一锅汤</h3>
+            <p>从备料、下面到出碗，用固定机位加中近景讲清一碗早餐的全部流程，是色釉釉小视频网站上长期热度较高的美食短片。</p>
+            <div class="video-meta"><span>播放 5.2万</span><span>点赞 <b class="like-count">962</b></span></div>
+            <div class="video-actions">
+              <button class="mini-btn like-btn" type="button">♡ 点赞</button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tag="旅拍" data-title="旅拍 海边 日落 公路 风景">
+          <div class="video-thumb">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=70" alt="海平面日落时分的旅拍短视频封面" loading="lazy" width="800" height="450">
+            <span class="badge">旅拍</span>
+            <span class="duration">03:05</span>
+          </div>
+          <div class="video-body">
+            <h3>潮线退去后的十分钟</h3>
+            <p>日落前十分钟的延时素材与海浪原声结合，讲述沿海公路旅拍的取景思路，在免费短视频资源中长期居前。</p>
+            <div class="video-meta"><span>播放 7.4万</span><span>点赞 <b class="like-count">1503</b></span></div>
+            <div class="video-actions">
+              <button class="mini-btn like-btn" type="button">♡ 点赞</button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tag="日常" data-title="日常 咖啡 手冲 桌面 生活">
+          <div class="video-thumb">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=70" alt="桌面手冲咖啡日常短视频封面" loading="lazy" width="800" height="450">
+            <span class="badge">日常</span>
+            <span class="duration">01:22</span>
+          </div>
+          <div class="video-body">
+            <h3>一杯手冲的十五秒</h3>
+            <p>把安静的日常压缩进短镜头，适合午休时在色釉釉小视频网站快速观看，评论区常见关于水温与研磨度的分享。</p>
+            <div class="video-meta"><span>播放 3.9万</span><span>点赞 <b class="like-count">741</b></span></div>
+            <div class="video-actions">
+              <button class="mini-btn like-btn" type="button">♡ 点赞</button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tag="创意" data-title="创意 转场 剪辑 光影 短片">
+          <div class="video-thumb">
+            <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=70" alt="创意光影转场短视频的封面画面" loading="lazy" width="800" height="450">
+            <span class="badge">创意</span>
+            <span class="duration">00:58</span>
+          </div>
+          <div class="video-body">
+            <h3>三十一个遮罩转场</h3>
+            <p>用门、窗、墙面和手部遮挡完成连续转场，短平快的节奏让这条创意短片在手机高清短视频频道被反复收藏。</p>
+            <div class="video-meta"><span>播放 4.5万</span><span>点赞 <b class="like-count">1106</b></span></div>
+            <div class="video-actions">
+              <button class="mini-btn like-btn" type="button">♡ 点赞</button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tag="城市" data-title="城市 地铁 通勤 人流 记录">
+          <div class="video-thumb">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="早高峰地铁站人流记录的短视频封面" loading="lazy" width="800" height="450">
+            <span class="badge">城市</span>
+            <span class="duration">02:36</span>
+          </div>
+          <div class="video-body">
+            <h3>七点四十的换乘通道</h3>
+            <p>以长焦压缩人流与扶梯的层次关系，记录通勤高峰里的秩序感，属于城市纪实向的短视频资源。</p>
+            <div class="video-meta"><span>播放 2.7万</span><span>点赞 <b class="like-count">518</b></span></div>
+            <div class="video-actions">
+              <button class="mini-btn like-btn" type="button">♡ 点赞</button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-msg" id="emptyMsg">没有匹配的短片，换个关键词或标签再试试吧。</p>
+    </div>
+  </section>
+
+  <section id="topics" aria-labelledby="topicsTitle" style="background:#eef3fb;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Insights</span>
+        <h2 id="topicsTitle">短视频创作与观看的七个关键点</h2>
+        <p>围绕色釉釉小视频网站的运营实践，我们把观众常问的问题和创作者常踩的坑整理成七个方向，方便大家快速判断内容质量。</p>
+      </div>
+
+      <div class="feature-grid">
+        <div class="feature-card">
+          <div class="feature-ico" aria-hidden="true">◱</div>
+          <h3>竖屏与横屏的选择</h3>
+          <p>竖屏更适合人物与局部动作，横屏适合风景与空间关系。色釉釉小视频网站会根据影片比例自动调整播放器容器，避免黑边浪费屏幕。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-ico" aria-hidden="true">◈</div>
+          <h3>前三秒的信息密度</h3>
+          <p>短视频的留存几乎由开头的画面决定。一个稳定的主体、一句清晰的提示，比花哨特效更能留住正在刷内容流的观众。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-ico" aria-hidden="true">☀</div>
+          <h3>光线优先于设备</h3>
+          <p>自然光下的手机画面往往胜过室内强灯的专业机位。逆光时段注意为人物补光，否则暗部噪点会明显影响观感。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-ico" aria-hidden="true">♪</div>
+          <h3>原声与配乐的取舍</h3>
+          <p>环境原声能建立真实感，配乐能建立情绪。建议在关键转场处保留一到两秒原声，让观众重新回到现场。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-ico" aria-hidden="true">⌘</div>
+          <h3>标题与封面的匹配</h3>
+          <p>封面要准确对应内容，标题避免夸张表述。色釉釉小视频网站对封面与内容一致性有审核要求，保证浏览体验可信。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-ico" aria-hidden="true">⚑</div>
+          <h3>移动端码率适配</h3>
+          <p>平台为同一支短片准备多档清晰度，移动网络默认标清起播，Wi-Fi 下自动切到高清，平衡流量消耗与画面细节。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-ico" aria-hidden="true">✎</div>
+          <h3>版权与素材来源</h3>
+          <p>音乐、字体与素材需注明授权来源。投稿入口会要求创作者确认素材合法性，这是长期运营短视频资源的基础。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-ico" aria-hidden="true">♁</div>
+          <h3>评论区的内容沉淀</h3>
+          <p>评论区常常比视频本身更有价值。观众补充的地点、店名与拍摄时间，让一条短视频具备了可持续的检索意义。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="guideTitle">
+    <div class="container two-col">
+      <article class="article-card">
+        <h2 id="guideTitle" style="font-size:clamp(1.35rem,3vw,1.8rem);margin-top:0">在色釉釉小视频网站，我们如何挑选一支值得看的短片</h2>
+        <p>色釉釉小视频网站的内容池每天都在增长，但观看时间却是有限的。因此我们建立了一套相对稳定的筛选思路：先看画面是否有明确主体，再看叙事是否在前十秒内成立，最后看评论与收藏的比值是否健康。这个顺序不是教条，却能让大多数普通观众少走弯路。</p>
+
+        <h3>一、主体明确：观众一眼知道在看什么</h3>
+        <p>无论是城市夜景、街边小吃还是一段手工制作，画面中心都应该有一个可信的视觉锚点。色釉釉小视频网站的技术团队在封面审核时，会优先保留主体占据画面三分之一以上面积的作品，因为这样的缩略图在移动端小尺寸下仍然能被辨认。</p>
+
+        <h3>二、节奏可控：留白比堆砌更高级</h3>
+        <p>一支两分钟的短片如果每一秒都在切换，很容易让观众疲劳。我们观察到，在关键画面后停留一点五到两秒，反而能提升完播率。很多在免费短视频资源中反复被推荐的作品，胜在懂节奏而非懂特效，这一点在旅拍与日常类内容里尤其明显。</p>
+
+        <h3>三、信息可信：地点、时间与人物关系清楚</h3>
+        <p>观看短视频的用户往往带着具体的检索目的，比如寻找某个城市的清晨街景，或者想确认一家小店的出品。色釉釉小视频网站鼓励创作者在简介中补全拍摄时间与大致区域，让内容具备被再次检索的可能，也让城市记录类短片真正成为一座城市的影像档案。</p>
+
+        <h3>四、移动端优先：适配比参数更实际</h3>
+        <p>绝大多数观众在手机高清短视频场景下观看，屏幕尺寸、握持方式与网络环境都决定了最终的观感。我们把字幕位置控制在安全区内，把播放器控件放在拇指可及的高度，并用流式布局确保不同宽度下信息不遮挡。这些细节不会出现在片尾字幕里，却直接影响观看体验。</p>
+
+        <h3>五、长期更新：稳定比爆款更重要</h3>
+        <p>一个健康的短视频分享平台需要稳定产出，而不是偶尔的爆款。色釉釉小视频网站为持续更新的创作者提供清晰的发布计划和数据回看，帮助大家判断哪些主题值得继续深挖，哪些方向应当及时调整。</p>
+
+        <h3>六、互动起点：点赞、收藏与评论各有用途</h3>
+        <p>点赞是即时情绪，收藏是使用意图，评论是信息补充。三者在色釉釉小视频网站上有不同的展示位置：点赞驱动推荐权重，收藏进入个人片单，评论则组成可被检索的补充资料。理解三者的差别，能让观众更快找到自己真正想看的内容。</p>
+      </article>
+
+      <aside class="side-stack">
+        <div class="side-card">
+          <h3>本周热度排行</h3>
+          <ul class="trend-list">
+            <li><span class="num">1</span><span>潮线退去后的十分钟 · 旅拍</span></li>
+            <li><span class="num">2</span><span>灯火三公里：一条街的夜晚 · 城市</span></li>
+            <li><span class="num">3</span><span>六点半的第一锅汤 · 美食</span></li>
+            <li><span class="num">4</span><span>三十一个遮罩转场 · 创意</span></li>
+            <li><span class="num">5</span><span>一杯手冲的十五秒 · 日常</span></li>
+          </ul>
+        </div>
+        <div class="side-card">
+          <h3>平台小贴士</h3>
+          <p>在搜索框输入“夜景”“面馆”“转场”等词，列表会即时过滤；点击左侧标签可组合筛选。想保存喜欢的短片，点一下收藏按钮即可切换状态。</p>
+        </div>
+        <div class="side-card">
+          <h3>内容更新节奏</h3>
+          <p>周一城市纪实，周三美食烟火，周五旅拍风景，周末创意与日常。节假日会额外增加主题合集，方便连续观看。</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle" style="background:#eef3fb;border-block:1px solid var(--line)">
+    <div class="container about-grid">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=70" alt="色釉釉小视频网站内容团队进行短视频剪辑与调色的工作场景" loading="lazy" width="900" height="620">
+        <figcaption style="font-size:.82rem;color:var(--muted);padding:.6rem .2rem">内容团队在剪辑与调色过程中对码率、字幕安全区逐项核对。</figcaption>
+      </figure>
+      <div>
+        <span class="kicker" style="color:var(--accent-dark);font-weight:800;font-size:.82rem;letter-spacing:2px">About</span>
+        <h2 id="aboutTitle" style="font-size:clamp(1.35rem,3vw,1.8rem);margin:.4rem 0 .8rem">关于色釉釉小视频网站</h2>
+        <p style="color:var(--ink-soft)">色釉釉小视频网站成立于 2021 年，最初只是一个城市影像的收藏夹，如今已发展为面向移动端的短视频在线观看与免费短视频资源分享平台。我们不追求数量上的绝对领先，而是希望每一支被推荐的作品都经得起反复观看。</p>
+        <p style="color:var(--ink-soft)">平台的技术团队长期投入在移动端播放体验上：自适应容器、分段加载、低码率起播、字幕安全区与触控优化，共同构成稳定流畅的观看基础。内容团队则负责选题与审核，确保标题、封面与正片保持一致。</p>
+        <p style="color:var(--ink-soft)">如果你也在拍摄短视频，欢迎通过投稿入口提交作品。我们会给出具体的修改建议，而不是简单的一句“谢谢投稿”。</p>
+        <div class="stat-row">
+          <div><strong>2021</strong><span>平台上线</span></div>
+          <div><strong>18城</strong><span>内容覆盖</span></div>
+          <div><strong>每日200+</strong><span>新增短片</span></div>
+          <div><strong>96%</strong><span>播放成功率</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="community" aria-labelledby="communityTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Community</span>
+        <h2 id="communityTitle">观众评论：他们这样描述色釉釉小视频网站</h2>
+        <p>评论来自真实观看场景的观后感，点击“展开补充”可查看更完整的讨论内容。</p>
+      </div>
+      <div class="comment-list" id="commentList">
+
+        <article class="comment">
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">林</span>
+            <strong>林屿</strong>
+            <time datetime="2026-11-28">2026-11-28</time>
+          </div>
+          <p>在色釉釉小视频网站看《潮线退去后的十分钟》时，海浪的声音没有被配乐盖掉，这点特别难得。看完专门去找了附近的沿海公路。</p>
+          <div class="comment-actions">
+            <button class="mini-btn comment-toggle" type="button">展开补充</button>
+            <button class="mini-btn copy-link" type="button">复制链接</button>
+          </div>
+          <div class="comment-extra">补充：片尾标注的拍摄时间在下午五点左右，光线柔和，适合拍逆光人像。前一天下雨，沙滩颜色比平时更深。</div>
+        </article>
+
+        <article class="comment">
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">周</span>
+            <strong>周与舟</strong>
+            <time datetime="2026-11-19">2026-11-19</time>
+          </div>
+          <p>手机端播放很顺，标清起播几乎没有等待。标清与高清切换的时候画面不会有明显跳变，通勤路上看很合适。</p>
+          <div class="comment-actions">
+            <button class="mini-btn comment-toggle" type="button">展开补充</button>
+            <button class="mini-btn copy-link" type="button">复制链接</button>
+          </div>
+          <div class="comment-extra">补充：在地铁里切了两三次网络，缓冲大概只停了不到一秒，加载策略处理得比想象中好。</div>
+        </article>
+
+        <article class="comment">
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">苏</span>
+            <strong>苏白</strong>
+            <time datetime="2026-11-07">2026-11-07</time>
+          </div>
+          <p>作为拍日常的人，我最喜欢这里的一点是没人要求你必须做爆款。拍一杯手冲、拍一次晾衣服，也能被认真看完。</p>
+          <div class="comment-actions">
+            <button class="mini-btn comment-toggle" type="button">展开补充</button>
+            <button class="mini-btn copy-link" type="button">复制链接</button>
+          </div>
+          <div class="comment-extra">补充：希望以后能加一个按拍摄设备筛选的功能，方便对比不同手机在同类光线下的表现。</div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于色釉釉小视频网站的观看、收藏与投稿，这里集中回答最常被问到的几个问题。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">观看视频需要注册账号吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>大多数短视频可直接在线观看，无需登录。收藏、评论与投稿需要账号支持，账号仅用于保存个人片单与作品记录。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机播放会消耗很多流量吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>平台提供多档清晰度。移动网络下默认以标清起播，可在播放器中手动切换到高清；连接 Wi-Fi 时会自动提高清晰度。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何把喜欢的短片加入收藏夹？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>在短片卡片或播放页面点击“收藏”按钮即可，按钮状态会立即变化，收藏内容可在个人中心的片单中查看。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">投稿有哪些基本要求？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>作品需为原创或已获得授权，画面无明显水印，标题与内容一致。时长建议在三十秒到五分钟之间，横竖屏均可。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">发现封面与内容不符怎么办？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可通过评论或举报入口反馈，内容团队会在一个工作日内复核，并根据情况调整推荐或下架处理。</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <span class="kicker" style="color:#ffd9a8;font-weight:800;font-size:.82rem;letter-spacing:2px">Join</span>
+          <h2 id="ctaTitle">把你的短片放到色釉釉小视频网站</h2>
+          <p>无论是一段城市清晨的记录，还是一次海边旅拍的即兴创作，只要有完整的主体和诚实的表达，都值得被看见。通过投稿入口提交作品，我们会在三个工作日内给出具体反馈。</p>
+          <div class="cta-actions">
+            <button class="btn" id="openSubmit" type="button">打开投稿入口</button>
+            <button class="btn ghost" id="openReport" type="button">内容举报反馈</button>
+          </div>
+          <p class="cta-note">提交前请确认素材版权，音乐与字体需注明来源。</p>
+        </div>
+        <div class="cta-panel">
+          <dl>
+            <dt>审核周期</dt><dd>1–3 个工作日</dd>
+            <dt>单支建议时长</dt><dd>30 秒 – 5 分钟</dd>
+            <dt>支持比例</dt><dd>9:16 / 16:9 / 1:1</dd>
+            <dt>反馈方式</dt><dd>站内消息 + 邮件</dd>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>色釉釉小视频网站</h4>
+        <p>专注手机高清短视频在线观看与免费短视频资源分享，聚合城市记录、美食烟火、旅拍风景与创意短片，每日持续更新。</p>
+        <p>内容仅供在线观赏与创作交流，请尊重原创与版权。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#shorts">精选短片</a></li>
+          <li><a href="#topics">专题解析</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#community">观众评论</a></li>
+          <li><a href="#about">关于平台</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容频道</h4>
+        <ul>
+          <li><a href="#shorts">城市纪实短片</a></li>
+          <li><a href="#shorts">美食烟火短片</a></li>
+          <li><a href="#shorts">旅拍风景短片</a></li>
+          <li><a href="#shorts">创意转场短片</a></li>
+          <li><a href="#shorts">日常记录短片</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与与反馈</h4>
+        <ul>
+          <li><button class="mini-btn" id="footerSubmit" type="button" style="width:100%">投稿入口</button></li>
+          <li><button class="mini-btn" id="footerReport" type="button" style="width:100%">举报反馈</button></li>
+          <li><button class="mini-btn" id="footerCopy" type="button" style="width:100%">复制本站链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 色釉釉小视频网站 · 短视频在线观看与资源分享</span>
+      <span>更新时间：2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>填写标题与内容简介，我们会把它排入审核队列，并在三个工作日内给出具体建议。</p>
+    <form id="submitForm">
+      <label for="sTitle" style="font-size:.88rem;font-weight:700">短片标题</label>
+      <input id="sTitle" type="text" placeholder="例如：清晨六点的老街口" required>
+      <label for="sDesc" style="font-size:.88rem;font-weight:700">内容简介</label>
+      <textarea id="sDesc" placeholder="简述拍摄地点、时间与画面内容，便于审核与检索。" required></textarea>
+      <div class="row">
+        <button class="btn ghost" type="button" data-close>取消</button>
+        <button class="btn" type="submit">提交投稿</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="reportTitle">举报反馈</h3>
+    <p>发现封面与内容不符、素材来源不明或有其他问题，请在此说明，我们会认真复核。</p>
+    <form id="reportForm">
+      <label for="rType" style="font-size:.88rem;font-weight:700">问题类型</label>
+      <input id="rType" type="text" placeholder="例如：封面与内容不符" required>
+      <label for="rDesc" style="font-size:.88rem;font-weight:700">补充说明</label>
+      <textarea id="rDesc" placeholder="请描述具体位置与情况。" required></textarea>
+      <div class="row">
+        <button class="btn ghost" type="button" data-close>取消</button>
+        <button class="btn" type="submit">提交反馈</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      mainNav.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.video-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var emptyMsg = document.getElementById('emptyMsg');
+  var activeTag = '全部';
+  var keyword = '';
+
+  function applyFilter(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagOk = (activeTag === '全部') || (card.dataset.tag === activeTag);
+      var text = (card.dataset.title + ' ' + card.textContent).toLowerCase();
+      var keyOk = !keyword || text.indexOf(keyword) !== -1;
+      var ok = tagOk && keyOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyMsg.style.display = shown ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  function runSearch(){
+    keyword = searchInput.value.trim().toLowerCase();
+    applyFilter();
+    if(keyword){
+      var visible = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+      toast(visible ? '找到 ' + visible + ' 支相关短片' : '没有匹配的短片，请换个关键词');
+    }
+  }
+  searchBtn.addEventListener('click', runSearch);
+  searchInput.addEventListener('input', function(){
+    keyword = searchInput.value.trim().toLowerCase();
+    applyFilter();
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.video-card');
+      var countEl = card.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      btn.textContent = liked ? '♥ 已赞' : '♡ 点赞';
+      toast(liked ? '已点赞这支短片' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入个人收藏夹' : '已移出收藏夹');
+    });
+  });
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.video-card');
+      var title = card.querySelector('h3').textContent;
+      var shareText = '分享色釉釉小视频网站短片：' + title;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(shareText).then(function(){
+          toast('分享文案已复制，可粘贴给朋友');
+        }).catch(function(){ toast(shareText); });
+      } else {
+        toast(shareText);
+      }
+      btn.textContent = '✓ 已分享';
+      setTimeout(function(){ btn.textContent = '↗ 分享'; }, 1800);
+    });
+  });
+
+  /* 评论区展开 + 复制链接 */
+  document.querySelectorAll('.comment-toggle').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.comment');
+      var expanded = item.classList.toggle('expanded');
+      btn.textContent = expanded ? '收起补充' : '展开补充';
+    });
+  });
+  function copyCurrentLink(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('页面链接已复制'); })
+      .catch(function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      toast('当前浏览器不支持自动复制，请手动复制地址栏');
+    }
+  }
+  document.querySelectorAll('.copy-link').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      copyCurrentLink();
+      btn.textContent = '✓ 已复制';
+      setTimeout(function(){ btn.textContent = '复制链接'; }, 1600);
+    });
+  });
+  document.getElementById('footerCopy').addEventListener('click', copyCurrentLink);
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    m.classList.add('show');
+    var first = m.querySelector('input, textarea, button');
+    if(first) first.focus();
+  }
+  function closeModals(){
+    document.querySelectorAll('.modal.show').forEach(function(m){ m.classList.remove('show'); });
+  }
+  document.getElementById('openSubmit').addEventListener('click', function(){ openModal('submitModal'); });
+  document.getElementById('footerSubmit').addEventListener('click', function(){ openModal('submitModal'); });
+  document.getElementById('openReport').addEventListener('click', function(){ openModal('reportModal'); });
+  document.getElementById('footerReport').addEventListener('click', function(){ openModal('reportModal'); });
+
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', closeModals);
+  });
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m) closeModals(); });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModals();
+  });
+
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var title = document.getElementById('sTitle').value.trim();
+    closeModals();
+    toast(title ? '投稿《' + title + '》已进入审核队列' : '投稿已提交');
+    this.reset();
+  });
+  document.getElementById('reportForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModals();
+    toast('举报反馈已提交，我们会在一个工作日内复核');
+    this.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+  </html>
